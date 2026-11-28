@@ -1,0 +1,126 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.peak885",
+    "module": "peak-ui",
+    "version": "0.1.5",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.7"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.joml",
+          "module": "joml",
+          "version": {
+            "requires": "1.10.8"
+          }
+        },
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl",
+          "version": {
+            "requires": "3.3.4"
+          }
+        },
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl-opengl",
+          "version": {
+            "requires": "3.3.4"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "peak-ui-0.1.5.jar",
+          "url": "peak-ui-0.1.5.jar",
+          "size": 303625,
+          "sha512": "3d34a917b160b6e9a256103091588d68596d0059689a915b2cb5ea8b55953afc2c0917c93e6af76d251f15a3d322d0cd0f582246503f1ed1b64136209d26b4f7",
+          "sha256": "1e3d720ccc3a83020cb028aada8ea75083796b04dfaf7ba659e1264cb6dd6a14",
+          "sha1": "9a58b149bfe04a8ee57e67aa8a405176b0eaefd5",
+          "md5": "29d18110b972964ecca15a20a534028c"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.joml",
+          "module": "joml",
+          "version": {
+            "requires": "1.10.8"
+          }
+        },
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl",
+          "version": {
+            "requires": "3.3.4"
+          }
+        },
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl-opengl",
+          "version": {
+            "requires": "3.3.4"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "peak-ui-0.1.5.jar",
+          "url": "peak-ui-0.1.5.jar",
+          "size": 303625,
+          "sha512": "3d34a917b160b6e9a256103091588d68596d0059689a915b2cb5ea8b55953afc2c0917c93e6af76d251f15a3d322d0cd0f582246503f1ed1b64136209d26b4f7",
+          "sha256": "1e3d720ccc3a83020cb028aada8ea75083796b04dfaf7ba659e1264cb6dd6a14",
+          "sha1": "9a58b149bfe04a8ee57e67aa8a405176b0eaefd5",
+          "md5": "29d18110b972964ecca15a20a534028c"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "peak-ui-0.1.5-sources.jar",
+          "url": "peak-ui-0.1.5-sources.jar",
+          "size": 247567,
+          "sha512": "e3587579061ce3d881af7ce6ee054b2cefe72626ffa61d37c73ad9521ce93b63e415d7e26bc2ac955168d9a0b4205eaf38643003542f5940ebce93e69c49960b",
+          "sha256": "72e8a1210504d0fc368f22517207820ac63d720e1c100159806b489600569be3",
+          "sha1": "f7519268d0a3e6c8d0193997e6b19ca26a9e0f91",
+          "md5": "6183cf6362af2331db849c138b5bcba1"
+        }
+      ]
+    }
+  ]
+}
