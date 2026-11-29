@@ -1,0 +1,229 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.peak885.gradle",
+    "module": "ForgeGradle",
+    "version": "0.1.4",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.1.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "ForgeGradle-0.1.4-plain.jar",
+          "url": "ForgeGradle-0.1.4-plain.jar",
+          "size": 529931,
+          "sha512": "f165acd1efaef6bd18b1da9332595d241046f745058949febf8834ca6a17ee368e381143500f1b8452ba982da4bcb8cc8742165dae43091a87f3484c2e8c0742",
+          "sha256": "61a8b36495341b8a89439d03bf32d3a839572ca26f378d2b27910ccd15aa0d7c",
+          "sha1": "89358797f1e11937a8d5be1b3a6c6988f972189c",
+          "md5": "fd1b30d474cbe856aaafe3c0ab087a28"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.google.guava",
+          "module": "guava",
+          "version": {
+            "requires": "33.3.1-jre"
+          }
+        },
+        {
+          "group": "com.google.code.gson",
+          "module": "gson",
+          "version": {
+            "requires": "2.11.0"
+          }
+        },
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "okhttp",
+          "version": {
+            "requires": "4.12.0"
+          }
+        },
+        {
+          "group": "com.github.tony19",
+          "module": "named-regexp",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "com.cloudbees",
+          "module": "diff4j",
+          "version": {
+            "requires": "1.3"
+          }
+        },
+        {
+          "group": "org.ow2.asm",
+          "module": "asm",
+          "version": {
+            "requires": "9.7.1"
+          }
+        },
+        {
+          "group": "org.ow2.asm",
+          "module": "asm-commons",
+          "version": {
+            "requires": "9.7.1"
+          }
+        },
+        {
+          "group": "org.ow2.asm",
+          "module": "asm-tree",
+          "version": {
+            "requires": "9.7.1"
+          }
+        },
+        {
+          "group": "org.ow2.asm",
+          "module": "asm-util",
+          "version": {
+            "requires": "9.7.1"
+          }
+        },
+        {
+          "group": "org.ow2.asm",
+          "module": "asm-analysis",
+          "version": {
+            "requires": "9.7.1"
+          }
+        },
+        {
+          "group": "net.minecraftforge",
+          "module": "fernflower",
+          "version": {
+            "requires": "2.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "net.md-5",
+          "module": "SpecialSource",
+          "version": {
+            "requires": "1.11.4"
+          }
+        },
+        {
+          "group": "net.sf.opencsv",
+          "module": "opencsv",
+          "version": {
+            "requires": "2.3"
+          }
+        },
+        {
+          "group": "com.github.abrarsyed.jastyle",
+          "module": "jAstyle",
+          "version": {
+            "requires": "1.3"
+          }
+        },
+        {
+          "group": "net.sf.trove4j",
+          "module": "trove4j",
+          "version": {
+            "requires": "3.0.3"
+          }
+        },
+        {
+          "group": "com.github.jponge",
+          "module": "lzma-java",
+          "version": {
+            "requires": "1.3"
+          }
+        },
+        {
+          "group": "com.nothome",
+          "module": "javaxdelta",
+          "version": {
+            "requires": "2.0.1"
+          }
+        },
+        {
+          "group": "de.oceanlabs.mcp",
+          "module": "RetroGuard",
+          "version": {
+            "requires": "3.6.6"
+          }
+        },
+        {
+          "group": "de.oceanlabs.mcp",
+          "module": "mcinjector",
+          "version": {
+            "requires": "3.4-SNAPSHOT"
+          }
+        },
+        {
+          "group": "net.minecraftforge.srg2source",
+          "module": "Srg2Source",
+          "version": {
+            "requires": "3.3-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.eclipse.jdt",
+          "module": "org.eclipse.jdt.core",
+          "version": {
+            "requires": "3.10.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "ForgeGradle-0.1.4-plain.jar",
+          "url": "ForgeGradle-0.1.4-plain.jar",
+          "size": 529931,
+          "sha512": "f165acd1efaef6bd18b1da9332595d241046f745058949febf8834ca6a17ee368e381143500f1b8452ba982da4bcb8cc8742165dae43091a87f3484c2e8c0742",
+          "sha256": "61a8b36495341b8a89439d03bf32d3a839572ca26f378d2b27910ccd15aa0d7c",
+          "sha1": "89358797f1e11937a8d5be1b3a6c6988f972189c",
+          "md5": "fd1b30d474cbe856aaafe3c0ab087a28"
+        }
+      ]
+    },
+    {
+      "name": "shadowRuntimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "shadowed",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "ForgeGradle-0.1.4.jar",
+          "url": "ForgeGradle-0.1.4.jar",
+          "size": 25597209,
+          "sha512": "5c779667a7b0b4281adf1d306aeaa622b8235ed845ab2a8668c4ecf04a6dffb0901f68973ecb8c1a5cfe543c54ff565b121a0e07cb00485765c54c9c6cdffdf0",
+          "sha256": "cac37fec1f92c5989df6dbc0006954339873baeac6992caa65dc7806dcde2ba5",
+          "sha1": "78ec0d2d6708458ce39a69574f2e457971c9e36f",
+          "md5": "a46c34d758b1c055daf129de8845add3"
+        }
+      ]
+    }
+  ]
+}
