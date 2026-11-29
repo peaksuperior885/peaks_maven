@@ -3,11 +3,11 @@
   <groupId>dev.peak885.gradle.forge</groupId>
   <artifactId>dev.peak885.gradle.forge.gradle.plugin</artifactId>
   <versioning>
-    <latest>0.1.4</latest>
-    <release>0.1.4</release>
+    <latest>0.1.4-stable</latest>
+    <release>0.1.4-stable</release>
     <versions>
-      <version>0.1.4</version>
+      <version>0.1.4-stable</version>
     </versions>
-    <lastUpdated>20261129172546</lastUpdated>
+    <lastUpdated>20261129183839</lastUpdated>
   </versioning>
 </metadata>
