@@ -1,0 +1,140 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.peak885",
+    "module": "peak-ui",
+    "version": "0.1.6",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.7"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.blackears",
+          "module": "svg-salamander",
+          "version": {
+            "requires": "1.1.5.5"
+          }
+        },
+        {
+          "group": "org.joml",
+          "module": "joml",
+          "version": {
+            "requires": "1.10.8"
+          }
+        },
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl",
+          "version": {
+            "requires": "3.3.4"
+          }
+        },
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl-opengl",
+          "version": {
+            "requires": "3.3.4"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "peak-ui-0.1.6.jar",
+          "url": "peak-ui-0.1.6.jar",
+          "size": 319609,
+          "sha512": "b47503ab3f91222e5e18817c3f591fbfa6b06275d7acc213ee36f5c74c37d2f7d246ae09f1120da34a97a35a25dffc5d2424e092e5b67100af5d79afa2edab36",
+          "sha256": "5e11de9550e6059701989dd3d24299667ed12e5e6cf551ae57f1a559a5456388",
+          "sha1": "19621e970a64600d7dcc5493f2a92cc2cd5b6ec7",
+          "md5": "2666074dc5a0eb05cda957d67365dfce"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.blackears",
+          "module": "svg-salamander",
+          "version": {
+            "requires": "1.1.5.5"
+          }
+        },
+        {
+          "group": "org.joml",
+          "module": "joml",
+          "version": {
+            "requires": "1.10.8"
+          }
+        },
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl",
+          "version": {
+            "requires": "3.3.4"
+          }
+        },
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl-opengl",
+          "version": {
+            "requires": "3.3.4"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "peak-ui-0.1.6.jar",
+          "url": "peak-ui-0.1.6.jar",
+          "size": 319609,
+          "sha512": "b47503ab3f91222e5e18817c3f591fbfa6b06275d7acc213ee36f5c74c37d2f7d246ae09f1120da34a97a35a25dffc5d2424e092e5b67100af5d79afa2edab36",
+          "sha256": "5e11de9550e6059701989dd3d24299667ed12e5e6cf551ae57f1a559a5456388",
+          "sha1": "19621e970a64600d7dcc5493f2a92cc2cd5b6ec7",
+          "md5": "2666074dc5a0eb05cda957d67365dfce"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "peak-ui-0.1.6-sources.jar",
+          "url": "peak-ui-0.1.6-sources.jar",
+          "size": 256685,
+          "sha512": "f80b5c50a0d698e98eff9703bf25852b297d42beed3050eb91a2632133af6f5404cdaf14f161aaa4af9be75e3468c21996e3dacd903063b9fde582e47a0ff611",
+          "sha256": "44bc76121bf970c07d86335e9bd4359aa4b7be2b99a271f33aa294ddb6cb4e20",
+          "sha1": "1ac5d8437a4aec0a7014d5324eab06c8064a908d",
+          "md5": "b9fc23e84ce6315153d982e2312f3feb"
+        }
+      ]
+    }
+  ]
+}
