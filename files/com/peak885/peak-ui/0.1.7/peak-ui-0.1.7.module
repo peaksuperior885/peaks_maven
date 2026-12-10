@@ -1,0 +1,120 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.peak885",
+    "module": "peak-ui",
+    "version": "0.1.7",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.7"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.formdev",
+          "module": "svgSalamander",
+          "version": {
+            "requires": "1.1.4"
+          }
+        },
+        {
+          "group": "org.joml",
+          "module": "joml",
+          "version": {
+            "requires": "1.10.8"
+          }
+        },
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl",
+          "version": {
+            "requires": "3.3.4"
+          }
+        },
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl-opengl",
+          "version": {
+            "requires": "3.3.4"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "peak-ui-0.1.7.jar",
+          "url": "peak-ui-0.1.7.jar",
+          "size": 319134,
+          "sha512": "89897b10f95734e60f38b66634ea77b7e8b6b2b8f6ee5f53528df3fcf3d59de69a10aa0b888c78b605e0626e6aa5ef3950c60450967e60370e3d5042f896d61e",
+          "sha256": "68ac3435b4664ee5d95859761a9a6610a580e620ea482b418e27e78cd6b0cafe",
+          "sha1": "4c254dfbd7eeaa3c7466e53efc0db6b31daf4c10",
+          "md5": "a9d901949f4d458e288d878b0a06624f"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.formdev",
+          "module": "svgSalamander",
+          "version": {
+            "requires": "1.1.4"
+          }
+        },
+        {
+          "group": "org.joml",
+          "module": "joml",
+          "version": {
+            "requires": "1.10.8"
+          }
+        },
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl",
+          "version": {
+            "requires": "3.3.4"
+          }
+        },
+        {
+          "group": "org.lwjgl",
+          "module": "lwjgl-opengl",
+          "version": {
+            "requires": "3.3.4"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "peak-ui-0.1.7.jar",
+          "url": "peak-ui-0.1.7.jar",
+          "size": 319134,
+          "sha512": "89897b10f95734e60f38b66634ea77b7e8b6b2b8f6ee5f53528df3fcf3d59de69a10aa0b888c78b605e0626e6aa5ef3950c60450967e60370e3d5042f896d61e",
+          "sha256": "68ac3435b4664ee5d95859761a9a6610a580e620ea482b418e27e78cd6b0cafe",
+          "sha1": "4c254dfbd7eeaa3c7466e53efc0db6b31daf4c10",
+          "md5": "a9d901949f4d458e288d878b0a06624f"
+        }
+      ]
+    }
+  ]
+}

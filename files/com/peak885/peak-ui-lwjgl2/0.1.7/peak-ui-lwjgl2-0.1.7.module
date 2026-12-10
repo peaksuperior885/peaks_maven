@@ -1,0 +1,196 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.peak885",
+    "module": "peak-ui-lwjgl2",
+    "version": "0.1.7",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.7"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.formdev",
+          "module": "svgSalamander",
+          "version": {
+            "requires": "1.1.4"
+          }
+        },
+        {
+          "group": "org.joml",
+          "module": "joml",
+          "version": {
+            "requires": "1.10.8"
+          }
+        },
+        {
+          "group": "org.lwjgl.lwjgl",
+          "module": "lwjgl",
+          "version": {
+            "requires": "2.9.3"
+          }
+        },
+        {
+          "group": "org.lwjgl.lwjgl",
+          "module": "lwjgl-platform",
+          "version": {
+            "requires": "2.9.3"
+          },
+          "thirdPartyCompatibility": {
+            "artifactSelector": {
+              "name": "lwjgl-platform",
+              "type": "jar",
+              "extension": "jar",
+              "classifier": "natives-windows"
+            }
+          }
+        },
+        {
+          "group": "org.lwjgl.lwjgl",
+          "module": "lwjgl-platform",
+          "version": {
+            "requires": "2.9.3"
+          },
+          "thirdPartyCompatibility": {
+            "artifactSelector": {
+              "name": "lwjgl-platform",
+              "type": "jar",
+              "extension": "jar",
+              "classifier": "natives-linux"
+            }
+          }
+        },
+        {
+          "group": "org.lwjgl.lwjgl",
+          "module": "lwjgl-platform",
+          "version": {
+            "requires": "2.9.3"
+          },
+          "thirdPartyCompatibility": {
+            "artifactSelector": {
+              "name": "lwjgl-platform",
+              "type": "jar",
+              "extension": "jar",
+              "classifier": "natives-osx"
+            }
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "peak-ui-lwjgl2-0.1.7.jar",
+          "url": "peak-ui-lwjgl2-0.1.7.jar",
+          "size": 318962,
+          "sha512": "ffead109e8add5a2be4a89d8baee984d0834b96e976f04ff847759d3b2a9b9ee29c5a03332fd456f550224d3778c9241312ecfac15729708cc4349db964a9537",
+          "sha256": "0ea84e16f6af5fc2b1ce9288cf5126c99aad298ebec610ad20c710226e91faac",
+          "sha1": "1ca440f352a696c70563720f31c32e4a50503a2f",
+          "md5": "3fc8354a9292eef804de3b66e5cfa3c4"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.formdev",
+          "module": "svgSalamander",
+          "version": {
+            "requires": "1.1.4"
+          }
+        },
+        {
+          "group": "org.joml",
+          "module": "joml",
+          "version": {
+            "requires": "1.10.8"
+          }
+        },
+        {
+          "group": "org.lwjgl.lwjgl",
+          "module": "lwjgl",
+          "version": {
+            "requires": "2.9.3"
+          }
+        },
+        {
+          "group": "org.lwjgl.lwjgl",
+          "module": "lwjgl-platform",
+          "version": {
+            "requires": "2.9.3"
+          },
+          "thirdPartyCompatibility": {
+            "artifactSelector": {
+              "name": "lwjgl-platform",
+              "type": "jar",
+              "extension": "jar",
+              "classifier": "natives-windows"
+            }
+          }
+        },
+        {
+          "group": "org.lwjgl.lwjgl",
+          "module": "lwjgl-platform",
+          "version": {
+            "requires": "2.9.3"
+          },
+          "thirdPartyCompatibility": {
+            "artifactSelector": {
+              "name": "lwjgl-platform",
+              "type": "jar",
+              "extension": "jar",
+              "classifier": "natives-linux"
+            }
+          }
+        },
+        {
+          "group": "org.lwjgl.lwjgl",
+          "module": "lwjgl-platform",
+          "version": {
+            "requires": "2.9.3"
+          },
+          "thirdPartyCompatibility": {
+            "artifactSelector": {
+              "name": "lwjgl-platform",
+              "type": "jar",
+              "extension": "jar",
+              "classifier": "natives-osx"
+            }
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "peak-ui-lwjgl2-0.1.7.jar",
+          "url": "peak-ui-lwjgl2-0.1.7.jar",
+          "size": 318962,
+          "sha512": "ffead109e8add5a2be4a89d8baee984d0834b96e976f04ff847759d3b2a9b9ee29c5a03332fd456f550224d3778c9241312ecfac15729708cc4349db964a9537",
+          "sha256": "0ea84e16f6af5fc2b1ce9288cf5126c99aad298ebec610ad20c710226e91faac",
+          "sha1": "1ca440f352a696c70563720f31c32e4a50503a2f",
+          "md5": "3fc8354a9292eef804de3b66e5cfa3c4"
+        }
+      ]
+    }
+  ]
+}
