@@ -1,0 +1,145 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.peak885.gradle.wool",
+    "module": "wool",
+    "version": "0.1.0-dev",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.1.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "wool-0.1.0-dev.jar",
+          "url": "wool-0.1.0-dev.jar",
+          "size": 3875164,
+          "sha512": "8d11bbee613dfea775a338e7cd2b8f47a0ca4d7565b38fe0852670a235cb901f40222045c74378cd61a2fd708aebc6dd2db2230ba858f347dfb092f1908f34c2",
+          "sha256": "a4bb48b94652c46d6a5e5fd6ab2589898132bdf24c61a749e8d560a0da08fdbc",
+          "sha1": "9638140f4cd8fe49bec306d61de03da0d06d34bf",
+          "md5": "2523a65f5cd8294bc044ad58199e2d36"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "okhttp",
+          "version": {
+            "requires": "4.12.0"
+          }
+        },
+        {
+          "group": "org.tinylog",
+          "module": "tinylog-impl",
+          "version": {
+            "requires": "2.8.1"
+          }
+        },
+        {
+          "group": "org.tinylog",
+          "module": "tinylog-api",
+          "version": {
+            "requires": "2.8.1"
+          }
+        },
+        {
+          "group": "net.minecraftforge",
+          "module": "srgutils",
+          "version": {
+            "requires": "0.5.16"
+          }
+        },
+        {
+          "group": "blue.endless",
+          "module": "jankson",
+          "version": {
+            "requires": "1.2.3"
+          }
+        },
+        {
+          "group": "org.ow2.asm",
+          "module": "asm",
+          "version": {
+            "requires": "9.2"
+          }
+        },
+        {
+          "group": "org.ow2.asm",
+          "module": "asm-commons",
+          "version": {
+            "requires": "9.2"
+          }
+        },
+        {
+          "group": "org.ow2.asm",
+          "module": "asm-tree",
+          "version": {
+            "requires": "9.2"
+          }
+        },
+        {
+          "group": "net.fabricmc",
+          "module": "access-widener",
+          "version": {
+            "requires": "2.1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "wool-0.1.0-dev.jar",
+          "url": "wool-0.1.0-dev.jar",
+          "size": 3875164,
+          "sha512": "8d11bbee613dfea775a338e7cd2b8f47a0ca4d7565b38fe0852670a235cb901f40222045c74378cd61a2fd708aebc6dd2db2230ba858f347dfb092f1908f34c2",
+          "sha256": "a4bb48b94652c46d6a5e5fd6ab2589898132bdf24c61a749e8d560a0da08fdbc",
+          "sha1": "9638140f4cd8fe49bec306d61de03da0d06d34bf",
+          "md5": "2523a65f5cd8294bc044ad58199e2d36"
+        }
+      ]
+    },
+    {
+      "name": "shadowRuntimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "shadowed",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "wool-0.1.0-dev.jar",
+          "url": "wool-0.1.0-dev.jar",
+          "size": 3875164,
+          "sha512": "8d11bbee613dfea775a338e7cd2b8f47a0ca4d7565b38fe0852670a235cb901f40222045c74378cd61a2fd708aebc6dd2db2230ba858f347dfb092f1908f34c2",
+          "sha256": "a4bb48b94652c46d6a5e5fd6ab2589898132bdf24c61a749e8d560a0da08fdbc",
+          "sha1": "9638140f4cd8fe49bec306d61de03da0d06d34bf",
+          "md5": "2523a65f5cd8294bc044ad58199e2d36"
+        }
+      ]
+    }
+  ]
+}
