@@ -1,0 +1,152 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.peak885.gradle.wool",
+    "module": "wool",
+    "version": "0.1.1-dev",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.1.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "wool-0.1.1-dev.jar",
+          "url": "wool-0.1.1-dev.jar",
+          "size": 3945434,
+          "sha512": "234b6babe49361f931756f65064dd475d414600aa9342bc8b75133dedc2c5879f2ff915d2e3fb7bf18e998f164102a204bd03bc20768600c888ab13c2f40daea",
+          "sha256": "be8c023ecc4746518e4293d7da90f0c140ec2a7dddf4528c7650fc6909ea5e84",
+          "sha1": "c1b9185333ae235f78a5ab1effa025599159ca8b",
+          "md5": "0b5d677723ed23c041e31df7d3813a6f"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "okhttp",
+          "version": {
+            "requires": "4.12.0"
+          }
+        },
+        {
+          "group": "org.tinylog",
+          "module": "tinylog-impl",
+          "version": {
+            "requires": "2.8.1"
+          }
+        },
+        {
+          "group": "org.tinylog",
+          "module": "tinylog-api",
+          "version": {
+            "requires": "2.8.1"
+          }
+        },
+        {
+          "group": "org.apache.commons",
+          "module": "commons-csv",
+          "version": {
+            "requires": "1.10.0"
+          }
+        },
+        {
+          "group": "net.minecraftforge",
+          "module": "srgutils",
+          "version": {
+            "requires": "0.5.16"
+          }
+        },
+        {
+          "group": "blue.endless",
+          "module": "jankson",
+          "version": {
+            "requires": "1.2.3"
+          }
+        },
+        {
+          "group": "org.ow2.asm",
+          "module": "asm",
+          "version": {
+            "requires": "9.2"
+          }
+        },
+        {
+          "group": "org.ow2.asm",
+          "module": "asm-commons",
+          "version": {
+            "requires": "9.2"
+          }
+        },
+        {
+          "group": "org.ow2.asm",
+          "module": "asm-tree",
+          "version": {
+            "requires": "9.2"
+          }
+        },
+        {
+          "group": "net.fabricmc",
+          "module": "access-widener",
+          "version": {
+            "requires": "2.1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "wool-0.1.1-dev.jar",
+          "url": "wool-0.1.1-dev.jar",
+          "size": 3945434,
+          "sha512": "234b6babe49361f931756f65064dd475d414600aa9342bc8b75133dedc2c5879f2ff915d2e3fb7bf18e998f164102a204bd03bc20768600c888ab13c2f40daea",
+          "sha256": "be8c023ecc4746518e4293d7da90f0c140ec2a7dddf4528c7650fc6909ea5e84",
+          "sha1": "c1b9185333ae235f78a5ab1effa025599159ca8b",
+          "md5": "0b5d677723ed23c041e31df7d3813a6f"
+        }
+      ]
+    },
+    {
+      "name": "shadowRuntimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "shadowed",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "wool-0.1.1-dev.jar",
+          "url": "wool-0.1.1-dev.jar",
+          "size": 3945434,
+          "sha512": "234b6babe49361f931756f65064dd475d414600aa9342bc8b75133dedc2c5879f2ff915d2e3fb7bf18e998f164102a204bd03bc20768600c888ab13c2f40daea",
+          "sha256": "be8c023ecc4746518e4293d7da90f0c140ec2a7dddf4528c7650fc6909ea5e84",
+          "sha1": "c1b9185333ae235f78a5ab1effa025599159ca8b",
+          "md5": "0b5d677723ed23c041e31df7d3813a6f"
+        }
+      ]
+    }
+  ]
+}

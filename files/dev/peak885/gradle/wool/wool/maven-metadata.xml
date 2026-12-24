@@ -3,11 +3,11 @@
   <groupId>dev.peak885.gradle.wool</groupId>
   <artifactId>wool</artifactId>
   <versioning>
-    <latest>0.1.0-dev</latest>
-    <release>0.1.0-dev</release>
+    <latest>0.1.1-dev</latest>
+    <release>0.1.1-dev</release>
     <versions>
-      <version>0.1.0-dev</version>
+      <version>0.1.1-dev</version>
     </versions>
-    <lastUpdated>20261223233436</lastUpdated>
+    <lastUpdated>20261224144018</lastUpdated>
   </versioning>
 </metadata>
